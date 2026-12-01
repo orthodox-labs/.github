@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360"><defs><g id="a"><path d="M226 250 L234 120 L266 120 L274 250Z"/><circle cx="250" cy="110" r="20"/><circle cx="224" cy="130" r="15"/><circle cx="276" cy="130" r="15"/></g></defs>
+<g fill="#13233F" transform="translate(180 180) scale(.62) translate(-250 -250)"><use href="#a"/><use href="#a" transform="rotate(90 250 250)"/><use href="#a" transform="rotate(180 250 250)"/><use href="#a" transform="rotate(270 250 250)"/></g>
+<text x="360" y="180" font-family="'Cormorant Garamond', Georgia, serif" font-size="112" font-weight="700" fill="#13233F">Orthodox</text>
+<text x="366" y="262" font-family="'Cormorant Garamond', Georgia, serif" font-size="60" font-weight="600" letter-spacing="22" fill="#B08A1E">LABS</text>
+<g fill="none" stroke="#B08A1E" stroke-width="6" stroke-linecap="round"><path d="M602 240 C622 218 662 218 692 253"/><path d="M602 240 C622 262 662 262 692 227"/></g></svg>

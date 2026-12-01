@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="logo.png" width="96" alt="Orthodox Labs">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="lockup-dark.png">
+    <img src="lockup-light.png" width="460" alt="Orthodox Labs">
+  </picture>
 </p>
-
-<h1 align="center">Orthodox Labs</h1>
 
 <p align="center">Digital tools for Orthodox church service and pastoral care.</p>
 
